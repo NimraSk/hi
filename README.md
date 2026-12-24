@@ -1,5 +1,4 @@
-![image alt](https://github.com/NimraSk/hi/blob/9f1b93eb18d44486fe18d6ab6f19da5d7aa962b7/data-science-process.png)
-
+<img width="1178" height="537" alt="data-science-process" src="https://github.com/user-attachments/assets/1829d06e-a7cd-4d01-a71f-e45b58d373b8" />
 
 # HI
 just a trail
